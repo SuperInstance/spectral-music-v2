@@ -119,3 +119,11 @@ spectral-music-v2 = { git = "https://github.com/SuperInstance/spectral-music-v2"
 MIT
 
 Part of the [SuperInstance](https://github.com/SuperInstance) ecosystem.
+
+## Proving ground
+
+Measured on the ProArt proving ground, 2026-12-29:
+
+- cargo test on ProArt (CARGO_BUILD_JOBS=2): 37 passed, 0 failed.
+- cargo clippy --all-targets: rc=101, 14 warning lines.
+- no example/bench in repo; test counts above are the measured record.
